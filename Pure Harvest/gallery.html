@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore the PureHarvest Organics photo gallery featuring fresh produce and organic farming.">
+
+    <title>PureHarvest Organics | Gallery</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+    <!-- Website header -->
+    <header class="site-header">
+
+        <a href="index.html" class="logo">
+            PureHarvest
+            <span>ORGANICS</span>
+        </a>
+
+        <button class="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="main-nav">
+            &#9776;
+        </button>
+
+        <nav id="main-nav" aria-label="Main navigation">
+
+            <ul class="nav-links">
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="about.html">About Us</a></li>
+
+                <li><a href="products.html">Products</a></li>
+
+                <li>
+                    <a href="gallery.html" aria-current="page">
+                        Gallery
+                    </a>
+                </li>
+
+                <li>
+                    <a href="cart.html">
+                        Cart (<span id="cart-count">0</span>)
+                    </a>
+                </li>
+
+                <li><a href="contact.html">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main id="main-content">
+
+        <!-- Page banner -->
+        <section class="page-banner">
+
+            <p class="eyebrow">A CLOSER LOOK AT NATURE</p>
+
+            <h1>Our Organic Gallery</h1>
+
+            <p>
+                Discover the colours, freshness and beauty
+                behind wholesome organic living.
+            </p>
+
+        </section>
+
+        <!-- Interactive photo gallery -->
+        <section class="gallery-section section-padding">
+
+            <h2>From Farm to Table</h2>
+
+            <p class="section-description">
+                Select any photograph to view a larger version.
+            </p>
+
+            <div class="gallery-grid">
+
+                <figure class="gallery-card">
+
+                    <button type="button"
+                            class="gallery-button"
+                            aria-label="Enlarge organic farm photograph">
+
+                        <img src="images/farm.jpg"
+                             alt="Green crops growing on a farm"
+                             loading="lazy">
+
+                    </button>
+
+                    <figcaption>Inspired by Nature</figcaption>
+
+                </figure>
+
+                <figure class="gallery-card">
+
+                    <button type="button"
+                            class="gallery-button"
+                            aria-label="Enlarge fresh harvest photograph">
+
+                        <img src="images/farmer.jpg"
+                             alt="Freshly harvested farm produce"
+                             loading="lazy">
+
+                    </button>
+
+                    <figcaption>From the Farm</figcaption>
+
+                </figure>
+
+                <figure class="gallery-card">
+
+                    <button type="button"
+                            class="gallery-button"
+                            aria-label="Enlarge fresh fruit photograph">
+
+                        <img src="images/fruits.jpg"
+                             alt="Colourful selection of fresh fruits"
+                             loading="lazy">
+
+                    </button>
+
+                    <figcaption>Nature's Sweetness</figcaption>
+
+                </figure>
+
+                <figure class="gallery-card">
+
+                    <button type="button"
+                            class="gallery-button"
+                            aria-label="Enlarge vegetable photograph">
+
+                        <img src="images/vegetables.jpg"
+                             alt="Selection of fresh vegetables"
+                             loading="lazy">
+
+                    </button>
+
+                    <figcaption>Fresh and Wholesome</figcaption>
+
+                </figure>
+
+                <figure class="gallery-card">
+
+                    <button type="button"
+                            class="gallery-button"
+                            aria-label="Enlarge pantry essentials photograph">
+
+                        <img src="images/pantry.jpg"
+                             alt="Selection of pantry essentials"
+                             loading="lazy">
+
+                    </button>
+
+                    <figcaption>Everyday Essentials</figcaption>
+
+                </figure>
+
+                <figure class="gallery-card">
+
+                    <button type="button"
+                            class="gallery-button"
+                            aria-label="Enlarge strawberries photograph">
+
+                        <img src="images/strawberries.jpg"
+                             alt="Fresh red strawberries"
+                             loading="lazy">
+
+                    </button>
+
+                    <figcaption>Seasonal Goodness</figcaption>
+
+                </figure>
+
+            </div>
+
+        </section>
+
+        <!-- Enlarged image dialog -->
+        <dialog id="gallery-dialog"
+                aria-labelledby="gallery-caption">
+
+            <button type="button"
+                    id="close-gallery"
+                    class="gallery-close"
+                    aria-label="Close enlarged photograph">
+                &times;
+            </button>
+
+            <img id="gallery-large-image"
+                src="images/farm.jpg"
+                alt="">
+
+            <p id="gallery-caption"></p>
+
+        </dialog>
+
+        <!-- Call to action -->
+        <section class="cta section-padding">
+
+            <h2>Bring Nature into Your Kitchen</h2>
+
+            <p>Explore our range of wholesome organic products.</p>
+
+            <a href="products.html" class="btn">
+                Browse Products
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- Website footer -->
+    <footer class="site-footer">
+
+        <h3>PureHarvest Organics</h3>
+
+        <p>Fresh from nature, delivered with care.</p>
+
+        <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="products.html">Products</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <p>&copy; 2026 PureHarvest Organics.</p>
+
+        <p>Educational website project.</p>
+
+    </footer>
+
+</body>
+</html>

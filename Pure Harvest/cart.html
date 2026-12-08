@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Review your selected organic products at PureHarvest Organics.">
+
+    <title>PureHarvest Organics | Shopping Cart</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+    <!-- Website header -->
+    <header class="site-header">
+
+        <a href="index.html" class="logo">
+            PureHarvest
+            <span>ORGANICS</span>
+        </a>
+
+        <button class="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="main-nav">
+            &#9776;
+        </button>
+
+        <nav id="main-nav" aria-label="Main navigation">
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li>
+                    <a href="cart.html" aria-current="page">
+                        Cart (<span id="cart-count">0</span>)
+                    </a>
+                </li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main id="main-content">
+
+        <!-- Page banner -->
+        <section class="page-banner">
+
+            <p class="eyebrow">YOUR ORGANIC SELECTION</p>
+
+            <h1>Shopping Cart</h1>
+
+            <p>Review your favourite organic products.</p>
+
+        </section>
+
+        <!-- Shopping cart section -->
+        <section class="cart-section section-padding">
+
+            <h2>Your Shopping Basket</h2>
+
+            <p id="cart-status" role="status"></p>
+
+            <div class="cart-layout">
+
+                <!-- Cart products -->
+                <div class="cart-products">
+
+                    <div id="cart-items"></div>
+
+                    <button id="clear-cart"
+                            class="secondary-btn"
+                            type="button"
+                            hidden>
+                        Clear Shopping Cart
+                    </button>
+
+                    <a href="products.html"
+                       class="continue-shopping">
+                        Continue Shopping
+                    </a>
+
+                </div>
+
+                <!-- Order summary -->
+                <aside class="order-summary"
+                       aria-labelledby="summary-heading">
+
+                    <h2 id="summary-heading">Order Summary</h2>
+
+                    <div class="summary-row">
+
+                        <span>Subtotal</span>
+
+                        <span id="cart-subtotal">$0.00</span>
+
+                    </div>
+
+                    <div class="summary-row">
+
+                        <span>Delivery</span>
+
+                        <span id="delivery-cost">$0.00</span>
+
+                    </div>
+
+                    <div class="summary-row total-row">
+
+                        <strong>Total (AUD)</strong>
+
+                        <strong id="cart-total">$0.00</strong>
+
+                    </div>
+
+                    <p class="delivery-note">
+                        Free delivery on orders of $50 or more.
+                    </p>
+
+                    <button id="checkout-btn"
+                            class="btn checkout-btn"
+                            type="button"
+                            disabled>
+                        Proceed to Checkout
+                    </button>
+
+                    <p class="demo-note">
+                        This is an educational demonstration.
+                        No real payments or orders are processed.
+                    </p>
+
+                </aside>
+
+            </div>
+
+            <noscript>
+                <p>Please enable JavaScript to use the shopping cart.</p>
+            </noscript>
+
+        </section>
+
+    </main>
+
+    <!-- Website footer -->
+    <footer class="site-footer">
+
+        <h3>PureHarvest Organics</h3>
+
+        <p>Fresh from nature, delivered with care.</p>
+
+        <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="products.html">Products</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <p>&copy; 2026 PureHarvest Organics.</p>
+        <p>Educational website project.</p>
+
+    </footer>
+
+</body>
+</html>
