@@ -914,3 +914,81 @@ if (contactForm) {
     }
 
 }
+
+
+// =================================
+// Interactive photo gallery
+// =================================
+
+const galleryDialog =
+    document.getElementById("gallery-dialog");
+
+const galleryButtons =
+    document.querySelectorAll(".gallery-button");
+
+const galleryLargeImage =
+    document.getElementById("gallery-large-image");
+
+const galleryCaption =
+    document.getElementById("gallery-caption");
+
+const closeGalleryButton =
+    document.getElementById("close-gallery");
+
+
+if (galleryDialog && closeGalleryButton) {
+
+    let lastGalleryButton = null;
+
+    // Open the enlarged photograph
+
+    galleryButtons.forEach(function (button) {
+
+        button.addEventListener("click", function () {
+
+            const image = button.querySelector("img");
+
+            const caption = button
+                .closest("figure")
+                .querySelector("figcaption");
+
+            lastGalleryButton = button;
+
+            galleryLargeImage.src = image.src;
+
+            galleryLargeImage.alt = image.alt;
+
+            galleryCaption.textContent =
+                caption.textContent;
+
+            galleryDialog.showModal();
+
+            closeGalleryButton.focus();
+
+        });
+
+    });
+
+
+    // Close the enlarged photograph
+
+    closeGalleryButton.addEventListener("click", function () {  
+
+        galleryDialog.close();
+
+    });
+
+
+    // Restore keyboard focus after closing
+
+    galleryDialog.addEventListener("close", function () {
+
+        if (lastGalleryButton) {
+
+            lastGalleryButton.focus();
+
+        }
+
+    });
+
+}
