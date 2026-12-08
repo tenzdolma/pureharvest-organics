@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact PureHarvest Organics for product enquiries and customer assistance.">
+
+    <title>PureHarvest Organics | Contact Us</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">
+        Skip to main content
+    </a>
+
+    <!-- Website header -->
+    <header class="site-header">
+
+        <a href="index.html" class="logo">
+            PureHarvest
+            <span>ORGANICS</span>
+        </a>
+
+        <button class="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="main-nav">
+            &#9776;
+        </button>
+
+        <nav id="main-nav" aria-label="Main navigation">
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="products.html">Products</a></li>
+
+                <li>
+                    <a href="cart.html">
+                        Cart (<span id="cart-count">0</span>)
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html" aria-current="page">
+                        Contact
+                    </a>
+                </li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main id="main-content">
+
+        <!-- Page banner -->
+        <section class="page-banner">
+
+            <p class="eyebrow">WE ARE HERE TO HELP</p>
+
+            <h1>Contact Us</h1>
+
+            <p>We would love to hear from you.</p>
+
+        </section>
+
+        <!-- Contact information and form -->
+        <section class="contact-section section-padding">
+
+            <h2>Let's Get in Touch</h2>
+
+            <div class="contact-layout">
+
+                <!-- Business information -->
+                <div class="contact-information">
+
+                    <h3>Visit PureHarvest</h3>
+
+                    <p>
+                        Have a question about our products,
+                        organic food or your shopping experience?
+                        We are here to help.
+                    </p>
+
+                    <div class="contact-detail">
+
+                        <h3>Location</h3>
+
+                        <p>Sydney, NSW, Australia</p>
+
+                    </div>
+
+                    <div class="contact-detail">
+
+                        <h3>Email</h3>
+
+                        <p>hello@pureharvest.example</p>
+
+                    </div>
+
+                    <div class="contact-detail">
+
+                        <h3>Opening Hours</h3>
+
+                        <p>Monday – Friday: 9 am – 6 pm</p>
+
+                        <p>Saturday: 9 am – 5 pm</p>
+
+                        <p>Sunday: 10 am – 4 pm</p>
+
+                    </div>
+
+                    <p class="contact-disclaimer">
+                        PureHarvest Organics is a fictional
+                        business created for an educational project.
+                    </p>
+
+                </div>
+
+                <!-- Contact form -->
+                <div class="contact-form-container">
+
+                    <h3>Send Us a Message</h3>
+
+                    <p>All fields are required.</p>
+
+                    <form id="contact-form">
+
+                        <div class="form-group">
+
+                            <label for="full-name">
+                                Full Name
+                            </label>
+
+                            <input type="text"
+                                   id="full-name"
+                                   name="fullName"
+                                   placeholder="Enter your full name"
+                                   autocomplete="name"
+                                   minlength="2"
+                                   maxlength="100"
+                                   required>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="email">
+                                Email Address
+                            </label>
+
+                            <input type="email"
+                                   id="email"
+                                   name="email"
+                                   placeholder="Enter your email address"
+                                   autocomplete="email"
+                                   required>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="subject">
+                                Subject
+                            </label>
+
+                            <select id="subject"
+                                    name="subject"
+                                    required>
+
+                                <option value="">
+                                    Select a subject
+                                </option>
+
+                                <option value="products">
+                                    Product Enquiry
+                                </option>
+
+                                <option value="orders">
+                                    Shopping and Orders
+                                </option>
+
+                                <option value="feedback">
+                                    Feedback
+                                </option>
+
+                                <option value="general">
+                                    General Enquiry
+                                </option>
+
+                            </select>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="message">
+                                Your Message
+                            </label>
+
+                            <textarea id="message"
+                                      name="message"
+                                      rows="6"
+                                      minlength="10"
+                                      maxlength="1000"
+                                      placeholder="Write your message here..."
+                                      required></textarea>
+
+                        </div>
+
+                        <p class="form-note">
+                            Demonstration only. Your message
+                            will not be transmitted or stored.
+                        </p>
+
+                        <button type="submit"
+                                class="btn submit-btn">
+                                disabled>
+                            Send Message
+                        </button>
+
+                        <p id="form-status" role="status"></p>
+
+                    </form>
+
+                    <noscript>
+                        <p>Please enable JavaScript to use
+                           this demonstration form.</p>
+                    </noscript>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Frequently asked questions -->
+        <section class="faq-section section-padding">
+
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-container">
+
+                <details class="faq-item">
+
+                    <summary>What products do you offer?</summary>
+
+                    <p>
+                        Our demonstration catalogue includes
+                        organic fruits, vegetables and pantry
+                        essentials.
+                    </p>
+
+                </details>
+
+                <details class="faq-item">
+
+                    <summary>How much does delivery cost?</summary>
+
+                    <p>
+                        Our demonstration delivery fee is $5.99.
+                        Orders of $50 or more qualify for
+                        free delivery.
+                    </p>
+
+                </details>
+
+                <details class="faq-item">
+
+                    <summary>Can I place a real order?</summary>
+
+                    <p>
+                        No. This website is an educational
+                        demonstration and does not process
+                        real orders or payments.
+                    </p>
+
+                </details>
+
+                <details class="faq-item">
+
+                    <summary>How can I update my shopping cart?</summary>
+
+                    <p>
+                        Open the Cart page to increase or
+                        decrease quantities, remove products
+                        or clear your entire shopping cart.
+                    </p>
+
+                </details>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Website footer -->
+    <footer class="site-footer">
+
+        <h3>PureHarvest Organics</h3>
+
+        <p>Fresh from nature, delivered with care.</p>
+
+        <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="products.html">Products</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <p>&copy; 2026 PureHarvest Organics.</p>
+        <p>Educational website project.</p>
+
+    </footer>
+
+</body>
+</html>
